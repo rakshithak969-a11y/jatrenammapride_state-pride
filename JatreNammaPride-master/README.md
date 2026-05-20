@@ -51,7 +51,6 @@ app/
 2. Add your `google-services.json` to `app/` (optional — app works offline without it)
 3. Build & run on device/emulator (min SDK 28, Android 9.0+)
 
-## Author
 
-**Rakshitha K**
-MindMatrix Internship — Android App Development using Gen AI (Feb–May 2026)
+
+
