@@ -53,5 +53,5 @@ app/
 
 ## Author
 
-**Pete Royce Saldanha**
+**Rakshitha K**
 MindMatrix Internship — Android App Development using Gen AI (Feb–May 2026)
